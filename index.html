@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Basic page information and responsive viewport setup. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore a warm welcome in English and Bangla."
+    />
+    <meta name="theme-color" content="#f6f7f2" />
+    <title>Shobdo — Words that bring us closer</title>
+    <!-- Load English and Bengali fonts used by the page. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Keep styles and behavior in separate files for easier editing. -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- defer waits until the HTML is parsed before running JavaScript. -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header: brand, section links, theme control, and language control. -->
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Shobdo home">
+        <span>shobdo<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">Our approach</a>
+        <a href="#moments" data-i18n="navMoments">Everyday moments</a>
+      </nav>
+      <div class="header-controls">
+        <!-- JavaScript updates this accessible label and pressed state. -->
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+          title="Switch to dark theme"
+        >
+          <span aria-hidden="true">☾</span>
+        </button>
+        <!-- data-language is read by script.js when a language is selected. -->
+        <div class="language-switch" role="group" aria-label="Choose a language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true"></span>
+          <button type="button" data-language="bn" aria-pressed="false">বাং</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- A looping sample ticker; replace these headlines with current stories when available. -->
+    <section class="news-ticker" aria-labelledby="ticker-label">
+      <span class="ticker-label" id="ticker-label" data-i18n="breakingNews">BREAKING NEWS</span>
+      <div class="ticker-viewport" aria-live="off">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <a href="#moments" data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</a>
+            <span aria-hidden="true">·</span>
+            <a href="#moments" data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</a>
+            <span aria-hidden="true">·</span>
+          </div>
+          <!-- Repeat the headlines for a seamless loop; hide this copy from screen readers. -->
+          <div class="ticker-group" aria-hidden="true">
+            <span data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</span>
+            <span aria-hidden="true">·</span>
+            <span data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</span>
+            <span aria-hidden="true">·</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main content is split into sections, each with a linkable id. -->
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <!-- data-i18n values connect visible text to translations in script.js. -->
+          <p class="eyebrow" data-i18n="eyebrow">WORDS FOR EVERYONE</p>
+          <h1>
+            <span data-i18n="heroLineOne">More</span>
+            <span class="title-accent" data-i18n="heroLineTwo">understanding.</span>
+          </h1>
+          <p class="hero-description" data-i18n="heroDescription">
+            Language opens doors, not walls. Explore this space in English or
+            Bangla, and feel at home in the words you choose.
+          </p>
+          <a class="text-link" href="#about" data-i18n="discover">Explore our approach</a>
+        </div>
+      </section>
+
+      <!-- Introductory copy; the section id matches the header navigation link. -->
+      <section class="intro section-wrap" id="about">
+        <div class="intro-content">
+          <h2><span data-i18n="introTitleLineOne">More than translation.</span><br /><span data-i18n="introTitleLineTwo">A sense of belonging.</span></h2>
+          <div class="intro-copy">
+            <p data-i18n="introParagraphOne">
+              Good conversations begin when everyone feels included. Natural,
+              familiar words make room for everyone.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Articles form a naturally scrollable, newspaper-style story list. -->
+      <section class="moments section-wrap" id="moments">
+        <div class="moments-heading">
+          <h2 data-i18n="momentsTitle">A good word can change a moment.</h2>
+          <p data-i18n="momentsDescription">
+            A greeting, a listening ear, a little encouragement. Small moments
+            matter when we meet with care.
+          </p>
+        </div>
+        <div class="moment-grid">
+          <article class="moment-card">
+            <h3 data-i18n="cardOneTitle">Start with hello.</h3>
+            <p data-i18n="cardOneDescription">
+              A warm greeting starts a conversation and lets people know they
+              belong.
+            </p>
+          </article>
+
+          <article class="moment-card">
+            <h3 data-i18n="cardTwoTitle">Take time to listen.</h3>
+            <p data-i18n="cardTwoDescription">
+              Understanding begins with patience, curiosity, and being present—not
+              perfect words.
+            </p>
+          </article>
+
+          <article class="moment-card">
+            <h3 data-i18n="cardThreeTitle">Make room for everyone.</h3>
+            <p data-i18n="cardThreeDescription">
+              Speaking a preferred language lets people bring more of themselves
+              to every conversation.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer links open the services in a new tab; date and year are set by JavaScript. -->
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home">
+        <span>shobdo<span class="brand-period">.</span></span>
+      </a>
+      <div class="footer-details">
+        <p data-i18n="footerText">Made with care in English and Bangla.</p>
+        <time class="footer-date" id="current-date"></time>
+      </div>
+      <nav class="social-links" aria-label="Social links">
+        <a href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Gmail</a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </nav>
+      <span class="footer-location">© <span id="current-year"></span> · ঢাকা</span>
+    </footer>
+  </body>
+</html>
