@@ -200,7 +200,7 @@ button:focus-visible {
   cursor: pointer;
 }
 
-.language-switch button[aria-pressed="true"] {
+.language-switch button.is-selected {
   background: var(--ink);
   color: var(--paper);
 }
@@ -516,8 +516,8 @@ html[lang="bn"] .moment-card p {
     flex-wrap: wrap;
     white-space: normal;
   }
-
-  .ticker-group[aria-hidden="true"] {
+  
+  .ticker-group--duplicate {
     display: none;
   }
 }

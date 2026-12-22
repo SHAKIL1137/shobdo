@@ -2,12 +2,6 @@
 const translations = {
   en: {
     pageTitle: "Shobdo — Words that bring us closer",
-    navLabel: "Main navigation",
-    languageLabel: "Choose a language",
-    homeLabel: "Shobdo home",
-    socialLabel: "Social links",
-    themeDark: "Switch to dark theme",
-    themeLight: "Switch to light theme",
     navAbout: "Our approach",
     navMoments: "Everyday moments",
     breakingNews: "BREAKING NEWS",
@@ -39,12 +33,6 @@ const translations = {
   },
   bn: {
     pageTitle: "শব্দ — যে ভাষা আমাদের আরও কাছে আনে",
-    navLabel: "প্রধান নেভিগেশন",
-    languageLabel: "ভাষা বেছে নিন",
-    homeLabel: "শব্দের শুরুতে ফিরুন",
-    socialLabel: "সামাজিক যোগাযোগমাধ্যম",
-    themeDark: "ডার্ক থিম চালু করুন",
-    themeLight: "লাইট থিম চালু করুন",
     navAbout: "আমাদের ভাবনা",
     navMoments: "প্রতিদিনের মুহূর্ত",
     breakingNews: "সর্বশেষ খবর",
@@ -99,15 +87,10 @@ function updateDate(language) {
   yearElement.textContent = String(now.getFullYear());
 }
 
-// Apply a theme, update the button for screen readers, and tint the browser UI.
+// Apply a theme and tint the browser UI.
 function setTheme(isDark) {
   document.body.classList.toggle("dark-theme", isDark);
   document.documentElement.style.colorScheme = isDark ? "dark" : "light";
-  themeToggle.setAttribute("aria-pressed", String(isDark));
-  const copy = translations[document.documentElement.lang];
-  const label = isDark ? copy.themeLight : copy.themeDark;
-  themeToggle.setAttribute("aria-label", label);
-  themeToggle.title = label;
   themeToggle.querySelector("span").textContent = isDark ? "☀" : "☾";
   document
     .querySelector('meta[name="theme-color"]')
@@ -123,16 +106,6 @@ function setLanguage(language) {
 
   document.documentElement.lang = language;
   document.title = copy.pageTitle;
-  document.querySelector("nav").setAttribute("aria-label", copy.navLabel);
-  document
-    .querySelector(".language-switch")
-    .setAttribute("aria-label", copy.languageLabel);
-  document
-    .querySelector(".social-links")
-    .setAttribute("aria-label", copy.socialLabel);
-  document.querySelectorAll(".brand").forEach((brand) => {
-    brand.setAttribute("aria-label", copy.homeLabel);
-  });
 
   translatedElements.forEach((element) => {
     const translation = copy[element.dataset.i18n];
@@ -144,10 +117,7 @@ function setLanguage(language) {
   setTheme(document.body.classList.contains("dark-theme"));
 
   languageButtons.forEach((button) => {
-    button.setAttribute(
-      "aria-pressed",
-      String(button.dataset.language === language),
-    );
+    button.classList.toggle("is-selected", button.dataset.language === language);
   });
 }
 

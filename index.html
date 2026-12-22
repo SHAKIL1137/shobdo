@@ -25,50 +25,43 @@
   <body>
     <!-- Header: brand, section links, theme control, and language control. -->
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Shobdo home">
+      <a class="brand" href="#home">
         <span>shobdo<span class="brand-period">.</span></span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <nav class="main-nav">
         <a href="#about" data-i18n="navAbout">Our approach</a>
         <a href="#moments" data-i18n="navMoments">Everyday moments</a>
       </nav>
       <div class="header-controls">
-        <!-- JavaScript updates this accessible label and pressed state. -->
-        <button
-          class="theme-toggle"
-          type="button"
-          aria-label="Switch to dark theme"
-          aria-pressed="false"
-          title="Switch to dark theme"
-        >
-          <span aria-hidden="true">☾</span>
+        <button class="theme-toggle" type="button">
+          <span>☾</span>
         </button>
         <!-- data-language is read by script.js when a language is selected. -->
-        <div class="language-switch" role="group" aria-label="Choose a language">
-          <button type="button" data-language="en" aria-pressed="true">EN</button>
-          <span aria-hidden="true"></span>
-          <button type="button" data-language="bn" aria-pressed="false">বাং</button>
+        <div class="language-switch">
+          <button class="is-selected" type="button" data-language="en">EN</button>
+          <span></span>
+          <button type="button" data-language="bn">বাং</button>
         </div>
       </div>
     </header>
 
     <!-- A looping sample ticker; replace these headlines with current stories when available. -->
-    <section class="news-ticker" aria-labelledby="ticker-label">
-      <span class="ticker-label" id="ticker-label" data-i18n="breakingNews">BREAKING NEWS</span>
-      <div class="ticker-viewport" aria-live="off">
+    <section class="news-ticker">
+      <span class="ticker-label" data-i18n="breakingNews">BREAKING NEWS</span>
+      <div class="ticker-viewport">
         <div class="ticker-track">
           <div class="ticker-group">
             <a href="#moments" data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</a>
-            <span aria-hidden="true">·</span>
+            <span>·</span>
             <a href="#moments" data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</a>
-            <span aria-hidden="true">·</span>
+            <span>·</span>
           </div>
-          <!-- Repeat the headlines for a seamless loop; hide this copy from screen readers. -->
-          <div class="ticker-group" aria-hidden="true">
+          <!-- Repeat the headlines for a seamless visual loop. -->
+          <div class="ticker-group ticker-group--duplicate">
             <span data-i18n="tickerHeadlineOne">A warm hello helps people feel welcome.</span>
-            <span aria-hidden="true">·</span>
+            <span>·</span>
             <span data-i18n="tickerHeadlineTwo">Listening with care makes room for everyone.</span>
-            <span aria-hidden="true">·</span>
+            <span>·</span>
           </div>
         </div>
       </div>
@@ -151,7 +144,7 @@
         <p data-i18n="footerText">Made with care in English and Bangla.</p>
         <time class="footer-date" id="current-date"></time>
       </div>
-      <nav class="social-links" aria-label="Social links">
+      <nav class="social-links">
         <a href="https://mail.google.com/" target="_blank" rel="noopener noreferrer">Gmail</a>
         <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
