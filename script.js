@@ -23,12 +23,6 @@ const translations = {
     cardOneTitle: "Start with hello.",
     cardOneDescription:
       "A warm greeting starts a conversation and lets people know they belong.",
-    cardTwoTitle: "Take time to listen.",
-    cardTwoDescription:
-      "Understanding begins with patience, curiosity, and being present—not perfect words.",
-    cardThreeTitle: "Make room for everyone.",
-    cardThreeDescription:
-      "Speaking a preferred language lets people bring more of themselves to every conversation.",
     footerText: "Made with care in English and Bangla.",
   },
   bn: {
@@ -54,12 +48,6 @@ const translations = {
     cardOneTitle: "শুরু হোক শুভেচ্ছায়।",
     cardOneDescription:
       "আন্তরিক শুভেচ্ছায় কথার শুরু হয়, আর মানুষ বুঝতে পারেন—এখানে তিনি আপন।",
-    cardTwoTitle: "মন দিয়ে শুনুন।",
-    cardTwoDescription:
-      "বোঝাপড়া শুরু হয় ধৈর্য, কৌতূহল ও পাশে থাকা দিয়ে—নিখুঁত শব্দ দিয়ে নয়।",
-    cardThreeTitle: "সবার জন্য জায়গা রাখুন।",
-    cardThreeDescription:
-      "পছন্দের ভাষায় কথা বললে মানুষ প্রতিটি আলাপে নিজেকে আরও ভালোভাবে প্রকাশ করতে পারেন।",
     footerText: "বাংলা ও ইংরেজিতে, যত্ন নিয়ে তৈরি।",
   },
 };
